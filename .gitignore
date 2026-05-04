@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.coverage
+.tox/
+build/
+dist/
+
+# Editors / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Claude Code project state
+.claude/
+
+# Local build artifacts
+*.zip

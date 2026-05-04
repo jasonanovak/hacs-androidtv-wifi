@@ -1,0 +1,20 @@
+{
+  "domain": "androidtv_wifi",
+  "name": "Android Debug Bridge (Wi-Fi)",
+  "codeowners": ["@jasonanovak"],
+  "config_flow": true,
+  "documentation": "https://github.com/jasonanovak/androidtv_wifi",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/jasonanovak/androidtv_wifi/issues",
+  "loggers": ["adb_shell_wifi", "androidtv_wifi"],
+  "requirements": [
+    "adb-shell-wifi[wifi]==0.5.0",
+    "androidtv-wifi[wifi]==0.1.1"
+  ],
+  "version": "0.2.0",
+  "zeroconf": [
+    "_adb-tls-pairing._tcp.local.",
+    "_adb-tls-connect._tcp.local."
+  ]
+}
